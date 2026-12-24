@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">موتوری</string>
+    <string name="hero_banner_desc">تصویر موتورسواری در خیابان‌های قدیمی تهران</string>
+    <string name="garage_banner_desc">فضای گاراژ سنتی موتورسیکلت</string>
+    <string name="btn_play">شروع بازی</string>
+    <string name="btn_garage">گاراژ موتورها</string>
+    <string name="btn_stages">انتخاب مرحله</string>
+    <string name="btn_back">بازگشت</string>
+    <string name="btn_pause">توقف</string>
+    <string name="btn_resume">ادامه</string>
+    <string name="btn_restart">شروع مجدد</string>
+    <string name="btn_next_stage">مرحله بعد</string>
+    <string name="btn_home">منوی اصلی</string>
+    <string name="label_coins">سکه</string>
+    <string name="label_stars">ستاره</string>
+    <string name="label_near_miss">لایی</string>
+    <string name="label_combo">کومبو</string>
+    <string name="label_speed">سرعت</string>
+    <string name="label_distance">مسافت</string>
+</resources>

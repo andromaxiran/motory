@@ -1,0 +1,6 @@
+{
+  "name": "موتوری",
+  "description": "بازی دو‌بعدی موتورسواری و لایی‌کشی در خیابان‌های قدیمی ایران با مراحل ستاره‌دار و ارتقای موتور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
